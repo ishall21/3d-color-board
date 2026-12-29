@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb"><meta name="description" content="3D digit pattern board with draggable nodes, editable color connections and JSON, SVG, PNG export.">
+  <title>3D Color Board</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><div><div class="eyebrow">DIGIT PATTERN WORKSPACE</div><h1>3D Color Board</h1><p>Arrange digits, draw independent color paths, and save your board.</p></div><div class="top-actions"><button class="btn ghost" id="resetBtn">Reset board</button><button class="btn primary" id="saveJsonTop">Export JSON</button></div></header>
+<main class="layout">
+<section class="workspace card"><div class="board-head"><div><h2>Number board</h2><span class="muted">10 permanent digit boxes · drag to reposition</span></div><div class="board-tools"><button class="btn small" id="connectMode">＋ Connect</button><button class="btn small" id="addDigit">＋ Add result</button></div></div>
+<div class="board-wrap" id="boardWrap"><svg id="connectionSvg" class="connections" role="img" aria-label="Colored digit connections"></svg><div id="nodesLayer" class="nodes-layer"></div></div>
+<div class="board-foot"><span id="statusText">Drag a digit box to move it. Choose Connect to draw a line.</span><span class="legend"><i></i> Independent connections</span></div></section>
+<aside class="sidebar">
+<section class="card panel"><h2>Result input</h2><label for="resultInput">3D result (3 digits)</label><input id="resultInput" inputmode="numeric" maxlength="3" value="165" placeholder="e.g. 165"><div class="last-digit"><div><span class="muted">Last digit</span><strong id="lastDigit">5</strong></div><span class="hint">165 → 5</span></div>
+<label for="selectedDigit">Selected digit</label><div class="inline"><select id="selectedDigit"></select><button class="btn small" id="applyDigit">Update digit</button></div><p class="hint">The final digit is detected automatically and highlighted on the board.</p></section>
+<section class="card panel"><h2>Connection color</h2><div class="palette" id="palette"></div><div class="inline custom-row"><input type="color" id="customColor" value="#1d4ed8" aria-label="Choose custom connection color"><button class="btn small" id="useCustom">Use custom color</button></div><p class="hint">Each line keeps its own color. Changing one connection will not recolor the others.</p></section>
+<section class="card panel"><div class="section-title"><h2>Connections</h2><span id="connectionCount" class="count">0</span></div><div id="connectionList" class="connection-list"><p class="muted">No connections yet.</p></div><button class="btn danger-outline full" id="clearLines">Clear all lines</button></section>
+<section class="card panel"><h2>Import / export</h2><div class="export-grid"><button class="btn primary" id="exportJson">Export JSON</button><button class="btn" id="importJson">Import JSON</button><button class="btn" id="exportSvg">Export SVG</button><button class="btn" id="exportPng">Export PNG</button></div><input type="file" id="jsonFile" accept="application/json,.json" hidden><p class="hint">JSON saves digit positions and each line's individual color. SVG and PNG export the current board.</p></section>
+</aside></main><footer>Pattern visualization only — past results and colored lines do not predict or guarantee future lottery results.</footer>
+<script src="app.js"></script></body></html>
