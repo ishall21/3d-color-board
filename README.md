@@ -16,7 +16,7 @@ Open `index.html` in a modern browser. No build tools or dependencies are requir
 
 ## Use
 
-- Enter a three-digit result. The final digit is detected automatically (`165` → `5`) and highlighted.
+- Enter a three-digit result. The final digit is detected automatically (`800` → `0`) and highlighted.
 - Drag boxes to reposition them.
 - Select **Connect**, then tap/click a starting digit and a destination digit.
 - Change each connection's color independently in the Connections list; delete individual lines or clear all lines.
