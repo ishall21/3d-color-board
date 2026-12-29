@@ -25,3 +25,11 @@ Open `index.html` in a modern browser. No build tools or dependencies are requir
 This is a visual pattern-recording tool, not a lottery prediction system. Random draw results cannot be reliably predicted from past results or line patterns.
 ### Automatic result reset
 When a complete 3-digit result is entered, the board automatically rearranges the ten boxes starting from the result’s last digit (for example, 800 gives 0–9), and clears all colored connections.
+
+
+## Release
+
+**Version:** v1.0.0  
+**Release name:** 3D Color Board v1.0.0
+
+Initial public release with a default 3D result of `800`, ten draggable digit boxes (0–9), editable color-coded connections, automatic digit rearrangement and connection clearing when the result changes, JSON import/export, and SVG/PNG export. Built with HTML, CSS, JavaScript, and SVG; deployable on GitHub Pages.
